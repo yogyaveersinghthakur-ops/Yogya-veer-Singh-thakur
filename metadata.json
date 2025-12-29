@@ -1,0 +1,5 @@
+{
+  "name": "Y.V.S Music Player",
+  "description": "A sleek and functional music player built with React and Tailwind, featuring song playback, local file uploads, and Gemini-powered music recommendations based on current mood or playing track.",
+  "requestFramePermissions": []
+}
